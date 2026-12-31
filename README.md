@@ -5,7 +5,7 @@ YouTubeの再生ページから、その動画の曲が[全て歌詞の所為で
 1. Chromeのデベロッパーモードを有効化する。  
 ![dev-mode](https://github.com/user-attachments/assets/d95565dc-9348-4a6c-b7a1-f71b60c8a344)
 
-2. `git clone https://github.com/izumin2000/subekashi-addon-unofficial`でcloneする。またはZIPファイルをダウンロードして展開する。
+2. `git clone https://github.com/manmen2414/subekashi-chrome-extension`でcloneする。またはZIPファイルをダウンロードして展開する。
 3. Chromeの「パッケージ化されていない拡張機能を読み込む」ボタンから、プロジェクトのルートフォルダを選択する。
 4. 「全て歌詞の所為です。拡張機能」が表示されたらインストール完了。
    
